@@ -1,0 +1,6 @@
+{
+  "name": "LASTRO",
+  "description": "Arquivo da internet humana. Reconstrua a história legal e os metadados reais de suas imagens para avaliar sua proveniência e integridade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
